@@ -1,0 +1,6 @@
+notes.txt
+venv/
+__pycache__/
+*.egg-info/
+*.pyc
+.env

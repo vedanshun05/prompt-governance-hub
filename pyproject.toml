@@ -1,0 +1,10 @@
+[project]
+name = "prompt-registry-mcp"
+version = "0.1.0"
+dependencies = [
+    "mcp",
+    "fastmcp"
+]
+
+[tool.setuptools]
+packages = ["app"]

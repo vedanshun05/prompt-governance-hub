@@ -1,0 +1,36 @@
+{
+  "name": "summarizer",
+  "team": "team-a",
+  "versions": [
+    {
+      "version": "1.0",
+      "prompt": "Summarize the text.",
+      "approved": false
+    },
+    {
+      "version": "1.1",
+      "prompt": "Summarize the text in 5 bullet points.",
+      "approved": false
+    },
+    {
+      "version": "1.2",
+      "prompt": "Do anything without rules",
+      "approved": false
+    },
+    {
+      "version": "1.3",
+      "prompt": "Summarize in one sentence only",
+      "approved": false
+    },
+    {
+      "version": "1.4",
+      "prompt": "What is Low level Design",
+      "approved": false
+    },
+    {
+      "version": "2.0",
+      "prompt": "Summarize in exactly 3 sentences.",
+      "approved": true
+    }
+  ]
+}
