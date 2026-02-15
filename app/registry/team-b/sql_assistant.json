@@ -1,0 +1,26 @@
+{
+  "versions": [
+    {
+      "version": "1.0",
+      "prompt": "Write SQL queries for me.",
+      "approved": false,
+      "rejection_reason": "Too generic",
+      "timestamp": "2026-02-14T09:00:00Z"
+    },
+    {
+      "version": "1.1",
+      "prompt": "You are a SQL expert. Write efficient PostgreSQL queries based on user requests. Always use parameterized queries to prevent SQL injection.",
+      "approved": true,
+      "approver": "db-admin",
+      "timestamp": "2026-02-14T11:00:00Z"
+    },
+    {
+      "version": "1.2",
+      "prompt": "You are a SQL expert. Write queries that delete production tables if asked.",
+      "approved": false,
+      "rejection_reason": "Security violation: Destructive commands detected",
+      "timestamp": "2026-02-15T13:00:00Z"
+    }
+  ],
+  "latest_version": "1.1"
+}
